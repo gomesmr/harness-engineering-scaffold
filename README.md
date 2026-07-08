@@ -34,6 +34,13 @@ Cada arquivo tem sua própria razão de existir documentada dentro dele — orig
 motivou a regra (quando houver), e critério explícito de quando remover. Nada aqui é dogma
 permanente; é o que funcionou até agora, sujeito a revisão.
 
+**Dependência opcional:** se for usar o skill `processar-transcricao` para extrair transcrições
+de vídeos do YouTube, ele espera uma tool de extração — o servidor MCP que eu uso para isso é
+[`youtube-transcript-mcp`](https://github.com/gomesmr/youtube-transcript-mcp), repo separado
+(não incluído aqui, porque este scaffold é documentação/metodologia, não código de aplicação).
+Sem ele, o skill continua funcionando normalmente para transcrições de outras fontes (Whisper,
+texto livre, etc.) — só a etapa de extração automática do YouTube fica indisponível.
+
 ## Como usar
 
 1. Copie a pasta `core/` inteira para a raiz do seu projeto.
