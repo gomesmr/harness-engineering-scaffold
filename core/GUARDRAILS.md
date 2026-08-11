@@ -37,14 +37,11 @@ updated: 2026-07-03
 
 ## Git
 
-- **NUNCA** adicionar trailers de coautoria de agente de IA nos commits (ex.: `Co-Authored-By: Devin`, `Generated with [Devin](...)`) salvo instrução explícita do usuário
 - Autoria do commit pertence ao usuário; o agente é ferramenta, não coautor
 - Mensagem de commit em português brasileiro, sem trailers de geração automática
 - Mensagem focada no "porquê", não apenas no "o quê"
 - Verificar conteúdo sensível antes de commitar
 - Não pushar sem instrução explícita do usuário
-
-Origem: incidente 2026-05-22 (harness/) — agente incluiu trailers de coautoria de outro agente de IA em commit sem instrução.
 
 ---
 
